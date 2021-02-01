@@ -52,3 +52,18 @@ _To design a automatic ambu bag machine,which is able to do accurate air supply 
 |5|Dimension must be 2cubic feet|
 |6|Machine should be economical for 15-20 users|
 
+### 1.5-Establish functions
+
+|SI.NO|Functions|
+|------|---------|
+|1|Provides air|
+|2|Air circulation is done clean and safely|
+|3|Detect the person|
+|4|Indicate the process completion|
+|5|Variation in pressure|
+|6|Hold the bag tightly|
+
+
+**Problem definition version:-1.2**
+
+_To design a automatic ambu bag machine,which is able to do accurate air supply and sterilized air supplying process,it should be portable and user friendly.Should be able treat only ONE person at a time.Price of the device shouldn't cross more than ₹4000.Machine should indicate the process completion and should not supply air if there is no presence of patient._
