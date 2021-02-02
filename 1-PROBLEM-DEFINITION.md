@@ -31,6 +31,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |5 | Material to be used | Material used to build , must be non toxic and light weight |
 
 ### 1.3 Identification client's objectives
+
                                             Table 3 : Objective identification
 |SI.NO| Objectives |
 |-----|------------|
@@ -42,6 +43,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |06| Machine should be simple and effective |
 
 1.4 Identification constraints 
+
                                      Table 4 :Identification constraints
 |SI.NO | Constraints |
 |------|--------------|
@@ -52,5 +54,24 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |5 | the cost of machine should be within ₹4000 |
 |6|It must be made up of non- toxic material |
 |7| It should have rechargeable battery|
-`
+
+### Problem definition version 1.2 :-
+Design a automatic AMBU bag machine, which is able to supply the air, it should be portable and user friendly . Machine must not exceed the volume of 2 cubic  ft , should be able to treat one patient at once, budget should not exceed ₹4000 and it should work for 3 hours continuously 
+
+### 1.5 Establish function
+ 
+                             Table 5 : Identification function
+|SI.NO| Function|
+|-----|-----------|
+|1|pump of air |
+|2|Variation of pressure |
+|3| Calling button for patient |
+|4|Sense the patient |
+|5| indication after the completion of process|
+|6|Display of pressure , time and pluse rate|
+
+
+Problem definition version 1.3 :- 
+
+Design a automatic AMBU bag machine , which is able to supply the air , it should be portable and user friendly . Machine must not exceed the volume of 2 cubic ft , it should  treat one patient at once , the budget should not exceed ₹4000 and it should work for 3 hours continuously. Machine should sense the patient and indicate after the completion of process .   
 
