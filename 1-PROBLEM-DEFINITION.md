@@ -41,3 +41,16 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |05 | Machine should be safe to the patient |
 |06| Machine should be simple and effective |
 
+1.4 Identification constraints 
+                                     Table 4 :Identification constraints
+|SI.NO | Constraints |
+|------|--------------|
+|1| Machine should ble 3Kg weighted |
+|2| Dimension : 2ft x 1ft x 1ft |
+|3| The machine should treat one patient at once |
+|4| the machine should work for 3 hours continuously |
+|5 | the cost of machine should be within ₹4000 |
+|6|It must be made up of non- toxic material |
+|7| It should have rechargeable battery|
+`
+
