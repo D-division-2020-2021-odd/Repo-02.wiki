@@ -245,8 +245,12 @@ Although artificial ventilation is taught to us early and frequently reinforced 
 
 Monthly hands-on, scenario-based drills using the techniques described here should be practiced with your crew to guarantee you’re able to effectively work together to build the foundation for a successful resuscitation outcome. This small investment of time can mean a lifetime for your patients.
 
+INFORMATION GATHERED FROM FOLLOWING WEBSITES:-
 
-[CLICK HERE](https://en.wikipedia.org/wiki/Bag_valve_mask)
+[CLICK HERE TO GO TO GOOGLE] (https://en.wikipedia.org/wiki/Bag_valve_mask)
+
+[PART 1] (https://www.hindawi.com/journals/bmri/2014/762053/)
+
 
 
 
