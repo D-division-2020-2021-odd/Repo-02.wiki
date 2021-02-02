@@ -31,7 +31,7 @@ It is a automated medical device which is usually utilized to ventilate patient 
 
 |SI.NO|OBJECTIVE|
 |------|---------|
-|1|Machine should be antomatic|
+|1|Machine should be automatic|
 |2|Machine should be portable|
 |3|Machine should be sterilized|
 |4|Machine should be convenient|
