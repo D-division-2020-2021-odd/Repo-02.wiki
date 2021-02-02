@@ -253,7 +253,7 @@ Monthly hands-on, scenario-based drills using the techniques described here shou
 
 [PART 1] (https://www.hindawi.com/journals/bmri/2014/762053/)
 
-[PART 2](https://www.jems.com/patient-care/dos-and-don-ts-bag-valve-mask-ventilatio/)
+[PART 2] (https://www.jems.com/patient-care/dos-and-don-ts-bag-valve-mask-ventilatio/)
 
 
 
