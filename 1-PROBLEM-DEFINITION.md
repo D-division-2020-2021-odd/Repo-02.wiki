@@ -29,3 +29,15 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |3|Cost | The machine should build within minimum budget |
 |4 | no. of patient to be treated | One patient at once |
 |5 | Material to be used | Material used to build , must be non toxic and light weight |
+
+### 1.3 Identification client's objectives
+                                            Table 3 : Objective identification
+|SI.NO| Objectives |
+|-----|------------|
+|01| Machine should be automatic |
+|02| Machine should be portable |
+|03| Machine should be hygienic |
+|04 | Machine should be user friendly | 
+|05 | Machine should be safe to the patient |
+|06| Machine should be simple and effective |
+
