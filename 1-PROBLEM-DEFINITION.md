@@ -24,8 +24,8 @@ It is a automated medical device which is usually utilized to ventilate patient 
 |1|Materials to be used|Material should be light weight,flexible, and non toxic|
 |2|Cost|Machine should be edifice with base budget|
 |3|Weight of the machine|It should be easy to shift and transportable|
-|4|No of patients to be treated at once|Only ONE patient|
-|5|No of operations|The machine should work excellent for atleast 10-15 attempts|
+|4|No.of patients to be treated at once|Only ONE patient|
+|5|No.of operations|The machine should work excellent for atleast 10-15 attempts|
 
 ### 1.3-Identifying Client's Objective
 
