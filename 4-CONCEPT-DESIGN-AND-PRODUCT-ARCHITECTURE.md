@@ -37,17 +37,26 @@
 
 **4.6.1-Concept 1**
 
+
 ![c1](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160006.jpg?raw=true)
+
 
 **4.6.2-Concept 2**
 
 
+![c2](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160017.jpg?raw=true)
+
 
 **4.6.3-Concept 3**
 
+
 ![c3](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160029.jpg?raw=true)
 
+
 **4.6.4-Concept 4**
+
+
+
 
 
 
