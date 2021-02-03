@@ -7,7 +7,7 @@
 |3|Calling button for patient|
 |4|Differnt types of indicators|
 |5|Purification of air|
-|6|Display of time|
+|6|Display of timer|
 
 ## 4.2-FUNCTION TREE
 
