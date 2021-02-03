@@ -63,12 +63,12 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
                              Table 5 : Identification function
 |SI.NO| Function|
 |-----|-----------|
-|1|pump of air |
+|1|Pump of air |
 |2|Variation of pressure |
 |3| Calling button for patient |
 |4|Sense the patient |
-|5| indication after the completion of process|
-|6|Display of pressure , time and pluse rate|
+|5| Indication after the completion of process|
+|6|Display of time|
 
 
 Problem definition version 1.3 :- 
