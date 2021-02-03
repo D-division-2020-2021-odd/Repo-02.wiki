@@ -69,6 +69,8 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
 |4|Sense the patient |
 |5| Indication after the completion of process|
 |6|Display of time|
+|7|Purification of air|
+|8|Maintainance of variable speed of motor|
 
 
 Problem definition version 1.3 :- 
