@@ -70,6 +70,7 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
 |5| Indication after the completion of process|
 |6|Display of timer|
 |7|Purification of air|
+|8|Refill the air by itself|
 
 
 Problem definition version 1.3 :- 
