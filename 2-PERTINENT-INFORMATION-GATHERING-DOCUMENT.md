@@ -256,6 +256,13 @@ Monthly hands-on, scenario-based drills using the techniques described here shou
 [PART 2] (https://www.jems.com/patient-care/dos-and-don-ts-bag-valve-mask-ventilatio/)
 
 
-
-
-
+Gathering pertinent information
+                                 Table no. 1 Information collected from various sources
+|SI.NO| Components or parts used |Mechanism/working principle identified |links|
+|-----|-------------------------|----------------------------------------|-----|
+|     |Electronics/  Mechanical|                                           |     |
+|1|DCmotor,servomotor/   piston, lever |||
+|2|Battery/   Gears, Spring|||
+|3|Switch/  Sliding rod |||
+|4|Timer/  Thread|||
+|5|sensor/   One sided pusher |||
