@@ -1,1 +1,22 @@
-J
+## 4.1-ESTABLISHING THE FUNCTION
+
+|SL.NO|FUNCTIONS|
+|------|---------|
+|1|Pump the air|
+|2|Variation in air pressure|
+|3|Calling button for patient|
+|4|Differnt types of indicators|
+|5|Purification of air|
+
+## 4.2-FUNCTION TREE
+
+## 4.3-FUNCTION CLUSTERING
+
+## 4.4-SUB SYSTEM IDENTIFIED
+
+**1.Working unit**
+
+**2.Sensing unit**
+
+
+
