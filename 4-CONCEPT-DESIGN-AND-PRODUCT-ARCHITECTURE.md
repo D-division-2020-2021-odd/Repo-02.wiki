@@ -16,7 +16,7 @@
 
 ## 4.3-FUNCTION CLUSTERING
 
-
+![FTC](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(11).png?raw=true)
 
 ## 4.4-SUB SYSTEM IDENTIFIED
 
