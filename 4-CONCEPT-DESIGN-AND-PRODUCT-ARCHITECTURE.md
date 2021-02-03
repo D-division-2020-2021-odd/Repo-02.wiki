@@ -33,7 +33,6 @@
 ![mc1](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160103.jpg?raw=true)
 
 
-
 ![mc2](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160117.jpg?raw=true)
 
 
