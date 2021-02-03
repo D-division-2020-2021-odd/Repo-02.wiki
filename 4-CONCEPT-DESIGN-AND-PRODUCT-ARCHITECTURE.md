@@ -8,6 +8,7 @@
 |4|Differnt types of indicators|
 |5|Purification of air|
 |6|Display of timer|
+|7|Refill the air by itself|
 
 ## 4.2-FUNCTION TREE
 
