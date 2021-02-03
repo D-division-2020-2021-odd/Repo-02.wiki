@@ -1,11 +1,11 @@
-# 1.Problem definition 
+# Problem definition 
 
 ## Need statement:
 AMBU Bag is a medical device which is usually utilized to ventilation patients who cannot breathe adequately on their own. Among many types of ventilation 
 bag valve mask(BVM) is a automatic ventilator in which a bag is pressed to deliver air into the lungs  of the patient. In present work, a mechanical system 
 along with  microcontroller has been developed to automate the operation of BVM .
 
-### 1.1 Question and answers
+### 3.1 Question and answers
                               table : Question and answers 
 |SI.NO| Question |Answers | Objective/Function/constraint |
 |-----|----------|---------|------------------------------|
@@ -20,7 +20,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |9|What is the feature are expected?| It should pump air , provide variation in pressure , calling button for patient , it should be clean and hygienic , it should sense the patient and it should indicate after completion of process | Function | 
 
 
-### 1.2 Basic survey and requirements
+### 3.2 Basic survey and requirements
                                         Table 2: Observation from a literature survey
 |SI.ON |Observation from surveys | requirements |
 |------|--------------------------|-------------|
@@ -30,7 +30,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |4 | no. of patient to be treated | One patient at once |
 |5 | Material to be used | Material used to build , must be non toxic and light weight |
 
-### 1.3 Identification client's objectives
+### 3.3 Identification client's objectives
 
                                             Table 3 : Objective identification
 |SI.NO| Objectives |
@@ -42,7 +42,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |05 | Machine should be safe to the patient |
 |06| Machine should be simple and effective |
 
-### 1.4 Identification constraints 
+### 3.4 Identification constraints 
 
                                      Table 4 :Identification constraints
 |SI.NO | Constraints |
@@ -58,7 +58,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 ### Problem definition version 1.2 :-
 Design a automatic AMBU bag machine, which is able to supply the air, it should be portable and user friendly . Machine must not exceed the volume of 2 cubic  ft , should be able to treat one patient at once, budget should not exceed ₹4000 and it should work for 3 hours continuously 
 
-### 1.5 Establish function
+### 3.5 Establish function
  
                              Table 5 : Identification function
 |SI.NO| Function|
