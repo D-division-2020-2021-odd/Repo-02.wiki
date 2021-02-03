@@ -42,7 +42,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |05 | Machine should be safe to the patient |
 |06| Machine should be simple and effective |
 
-1.4 Identification constraints 
+### 1.4 Identification constraints 
 
                                      Table 4 :Identification constraints
 |SI.NO | Constraints |
