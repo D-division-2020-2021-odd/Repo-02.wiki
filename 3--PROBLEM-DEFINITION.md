@@ -68,7 +68,7 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
 |3| Calling button for patient |
 |4|Sense the patient |
 |5| Indication after the completion of process|
-|6|Display of time|
+|6|Display of timer|
 |7|Purification of air|
 
 
