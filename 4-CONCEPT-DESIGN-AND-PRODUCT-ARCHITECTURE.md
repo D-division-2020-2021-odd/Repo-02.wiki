@@ -9,7 +9,8 @@
 |5|Purification of air|
 |6|Display of timer|
 |7|Refill the air by itself|
-|8| Hold the tightily|
+|8| Hold the tightly |
+|9|check the availiability of patient|
 
 ## 4.2-FUNCTION TREE
 
