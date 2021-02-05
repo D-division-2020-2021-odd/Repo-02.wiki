@@ -9,8 +9,12 @@
 |5|Purification of air|
 |6|Display of timer|
 |7|Refill the air by itself|
+|8| Hold the tightily|
 
 ## 4.2-FUNCTION TREE
+
+
+![FT](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(18).png?raw=true)
 
 
 ## 4.3-FUNCTION CLUSTERING
