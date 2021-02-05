@@ -60,7 +60,7 @@ Design a automatic ambu bag which is safe to use, portable, hygienic and user fr
 
 
 ### Problem definition version 1.2 :-
-Design a automatic AMBU bag machine, which is able to supply the air, it should be portable and user friendly . Machine must not exceed the volume of 2 cubic  ft , should be able to treat one patient at once, budget should not exceed ₹4000 and it should work for 3 hours continuously 
+Design a automatic AMBU bag machine which should be portable, user friendly, safe to use and hygienic .Weight of the machine should be with 3kg. Machine must not exceed the volume of 2 cubic  ft , should be able to treat one patient at once, budget should not exceed ₹4000,machine should be made of non toxic material and it should work for 3 hours continuously 
 
 ### 3.5 Establish function
  
