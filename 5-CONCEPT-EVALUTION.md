@@ -64,7 +64,7 @@
 |e| Simple and effective |7| Arrangement of machinery is bit effective |
 
 
-|DESIGN IDEA 4|OBJECTIVE|SCORE GIVEN |JUSTIFICATION|
+|DESIGN IDEA 4|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
 |a|Safety|5|It is less safer compared to concept 2 |
 |b| Ease of use |7| It requires more energy |
