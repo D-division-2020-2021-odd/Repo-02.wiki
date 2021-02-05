@@ -47,8 +47,8 @@ along with  microcontroller has been developed to automate the operation of BVM 
                                      Table 4 :Identification constraints
 |SI.NO | Constraints |
 |------|--------------|
-|1| Machine should ble 3Kg weighted |
-|2| Dimension : 2ft x 1ft x 1ft |
+|1| Machine weight should not exceed 3kg |
+|2| Dimension of the machine should not cross 2ft x 1ft x 1ft |
 |3| The machine should treat one patient at once |
 |4| the machine should work for 3 hours continuously |
 |5 | the cost of machine should be within ₹4000 |
