@@ -40,7 +40,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |03| Machine should be hygienic |
 |04 | Machine should be user friendly | 
 |05 | Machine should be safe to the patient |
-|06| Machine should be simple and effective |
+
 
 ### 3.4 Identification constraints 
 
@@ -53,7 +53,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |4| the machine should work for 3 hours continuously |
 |5 | the cost of machine should be within ₹4000 |
 |6|It must be made up of non- toxic material |
-|7| It should have rechargeable battery|
+
 
 ### Problem definition version 1.2 :-
 Design a automatic AMBU bag machine, which is able to supply the air, it should be portable and user friendly . Machine must not exceed the volume of 2 cubic  ft , should be able to treat one patient at once, budget should not exceed ₹4000 and it should work for 3 hours continuously 
