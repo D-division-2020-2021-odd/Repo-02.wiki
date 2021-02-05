@@ -66,10 +66,9 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
 |1|Variation of pressure|
 |2|Calling button for patient
 |3|It should have display|
-|4||it should have indicators|
+|4|it should have indicators|
 
 
 Problem definition version 1.3 :- 
 
-Design a automatic AMBU bag machine , which is able to supply the air , it should be portable and user friendly . Machine must not exceed the volume of 2 cubic ft , it should  treat one patient at once , the budget should not exceed ₹4000 and it should work for 3 hours continuously. Machine should sense the patient and indicate after the completion of process .   
-
+Design a automatic ambu bag machine which is portable,safe,hygienic,user friendly and the dimension should not cross 2cubic feet.The badget should be within ₹4000.The weight of the machine should be within 3kg. and it should work continously
