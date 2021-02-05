@@ -253,6 +253,19 @@ Monthly hands-on, scenario-based drills using the techniques described here shou
 
 [PART 1] (https://www.hindawi.com/journals/bmri/2014/762053/)
 
-[PART 2] (https://www.jems.com/patient-care/dos-and-don-ts-bag-valve-mask-ventilatio/)
+[PART 2] (https://www.jems.com/patient-care/dos-and-don-ts-bag-valve-mask-ventilation)
 
+
+
+             INFORMATION COLLECTION BY VARIOUS SOURCES 
+
+
+
+|SL.NO|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
+|-|-|-|-|-|
+|1|DC MOTOR,SERVOMOTOR|PISTON|-|-|
+|2|BATTERY|GEARS AND SPRINGS|-|-|
+|3|SWITCHES|SLIDING ROD|-|-|
+|4|TIMER|TERAD-L LINKAGE|-|-|
+|5|SENSOR|ONE SIDED PUSHER|-|-|
 
