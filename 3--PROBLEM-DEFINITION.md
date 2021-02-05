@@ -6,7 +6,7 @@ bag valve mask(BVM) is a automatic ventilator in which a bag is pressed to deliv
 along with  microcontroller has been developed to automate the operation of BVM .
 
 ### 3.1 Question and answers
-                              table : Question and answers 
+                              Table 1: Question and answers 
 |SI.NO| Question |Answers | Objective/Function/constraint |
 |-----|----------|---------|------------------------------|
 |1| Should the machine be automatic or manual?|The machine should be automatic | Objective |
