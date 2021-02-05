@@ -41,6 +41,10 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |04 | Machine should be user friendly | 
 |05 | Machine should be safe to the patient |
 
+Problem definition version 1.1:-
+
+Design a automatic ambu bag which is safe to use, portable, hygienic and user friendly.
+
 
 ### 3.4 Identification constraints 
 
@@ -71,4 +75,4 @@ Design a automatic AMBU bag machine, which is able to supply the air, it should 
 
 Problem definition version 1.3 :- 
 
-Design a automatic ambu bag machine which is portable,safe,hygienic,user friendly and the dimension should not cross 2cubic feet.The badget should be within ₹4000.The weight of the machine should be within 3kg. and it should work continously
+Design a automatic ambu bag machine which is portable,safe,hygienic,user friendly and the dimension should not cross 2cubic feet.The badget should be within ₹4000.The weight of the machine should be within 3kg. and it should work continuously 3hrs.The machine should be made of non toxic material.There should be variation of pressure and calling button should be given for the patient.The machine should have display and indicators.
