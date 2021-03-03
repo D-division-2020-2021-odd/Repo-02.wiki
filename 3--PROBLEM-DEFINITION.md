@@ -12,7 +12,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |1| Should the machine be automatic or manual?|The machine should be automatic | Objective |
 |2|Machine should be fixed or portable?| The machine should be portable |Objective |
 |3|What should be the maximum weight of machine?|the machine should be 3Kg | constraint |
-|4|What should be the size of the machine?|Dimension:2ft x 1ft x 1ft | constraint |
+|4|What should be the size of the machine?|Dimension:2ft x 2ft x 1ft | constraint |
 |5|how many patients should it treat?|One patient at once | constraint |
 |6| Should the machine be user friendly?| Yes | Objective |
 |7| how much machine can cost?| Try to make within ₹4000 | constraint |
@@ -52,7 +52,7 @@ Design a automatic ambu bag which is safe to use, portable, hygienic and user fr
 |SI.NO | Constraints |
 |------|--------------|
 |1| Machine weight should not exceed 3kg |
-|2| Dimension of the machine should not cross 2ft x 1ft x 1ft |
+|2| Dimension of the machine should not cross 2ft x 2ft x 1ft |
 |3| The machine should treat one patient at once |
 |4| the machine should work for 3 hours continuously |
 |5 | the cost of machine should be within ₹4000 |
