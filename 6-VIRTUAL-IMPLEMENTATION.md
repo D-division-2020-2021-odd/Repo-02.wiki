@@ -11,4 +11,4 @@
 |8|LED LIGHT|-|OPERATING VOLTAGE|1|-|Rs30-50|
 |9|TWO CHANNEL RELAY|-|-|1|-|Rs150-200|
 |10|RACK AND PINION|HARD PLASTIC|-|1|-|Rs200-250|
-                           
+|11|HOLDING UNIT|WOOD|-|1|-|Rs500-600|                         
