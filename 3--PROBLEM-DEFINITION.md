@@ -68,9 +68,8 @@ Design a automatic AMBU bag machine which should be portable, user friendly, saf
 |SI.NO| Function|
 |-----|-----------|
 |1|Variation of pressure|
-|2|Calling button for patient
-|3|It should have display|
-|4|it should have indicators|
+|2|It should have display|
+|3|it should have indicators|
 
 
 Problem definition version 1.3 :- 
