@@ -17,7 +17,7 @@ along with  microcontroller has been developed to automate the operation of BVM 
 |6| Should the machine be user friendly?| Yes | Objective |
 |7| how much machine can cost?| Try to make within ₹4000 | constraint |
 |8| what is the battery life of machine?| The should work continuously  for 3 hours | Constraint |
-|9|What is the feature are expected?| It should pump air , provide variation in pressure , calling button for patient , it should be clean and hygienic , it should sense the patient and it should indicate after completion of process | Function | 
+|9|What is the feature are expected?| It should pump air , provide variation in pressure , it should be clean and hygienic , it should sense the patient and it should indicate after completion of process | Function | 
 
 
 ### 3.2 Basic survey and requirements
@@ -74,4 +74,4 @@ Design a automatic AMBU bag machine which should be portable, user friendly, saf
 
 Problem definition version 1.3 :- 
 
-Design a automatic ambu bag machine which is portable,safe,hygienic,user friendly and the dimension should not cross 2cubic feet.The badget should be within ₹4000.The weight of the machine should be within 3kg. and it should work continuously 3hrs.The machine should be made of non toxic material.There should be variation of pressure and calling button should be given for the patient.The machine should have display and indicators.
+Design a automatic ambu bag machine which is portable,safe,hygienic,user friendly and the dimension should not cross 2cubic feet.The badget should be within ₹4000.The weight of the machine should be within 3kg. and it should work continuously 3hrs.The machine should be made of non toxic material.There should be variation of pressure.The machine should have display and indicators.
