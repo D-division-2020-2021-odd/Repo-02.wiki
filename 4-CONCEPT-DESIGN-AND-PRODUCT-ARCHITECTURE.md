@@ -7,8 +7,8 @@
 |3|Process completion indicator|
 |4|Display of pressure|
 |5|Refill the air by itself|
-|6| Hold the bag tightly |
-|7|check the availability of patient by sensor|
+|6|Hold the bag tightly |
+|7|Check the availability of patient by sensor|
 
 
 ## 4.2-FUNCTION TREE:-
