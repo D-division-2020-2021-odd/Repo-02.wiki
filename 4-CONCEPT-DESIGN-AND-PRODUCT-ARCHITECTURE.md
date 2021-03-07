@@ -10,16 +10,6 @@
 |6| Hold the tightly |
 |7|check the availability of patient|
 
-## 4.2-FUNCTION TREE
-
-
-![FT](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(21).png?raw=true)
-
-
-## 4.3-FUNCTION CLUSTERING
-
-![FTC](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(20).png?raw=true)
-
 
 ## 4.4-SUB SYSTEM IDENTIFIED
 
@@ -33,12 +23,6 @@
 ### 4.5-Establishing Means –Morphological Chart
 
 
-![mc1](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160103.jpg?raw=true)
-
-
-![mc2](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160117.jpg?raw=true)
-
-
 
 
 ### 4.6-Concept Generation
@@ -50,10 +34,6 @@
 ![c1](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160006.jpg?raw=true)
 
 
-**4.6.2-Concept 2**
-
-
-![c2](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160017.jpg?raw=true)
 
 
 **4.6.3-Concept 3**
