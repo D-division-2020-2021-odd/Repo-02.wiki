@@ -17,16 +17,20 @@
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(33).png)
 
 
+
 ## 4.4-SUB SYSTEM IDENTIFIED
 
-**1.Handling unit**
+### 1.Handling unit
 
-**2.Indicating unit**
+### 2.Indicating unit
 
-**3.Displaying unit**
+### 3.Displaying unit
+
+
 
 
 ##  4.5-Establishing Means –Morphological Chart
+
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/1615119702322.jpg)
