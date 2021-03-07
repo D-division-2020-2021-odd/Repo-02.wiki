@@ -6,4 +6,4 @@
 |4|Display of pressure|
 |5|Refill the air by itself|
 |6| Hold the bag tightly |
-|7|check the availability of patient|
+|7|check the availability of patient by sensor|
