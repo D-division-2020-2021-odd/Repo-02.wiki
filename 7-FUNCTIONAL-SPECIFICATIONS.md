@@ -6,4 +6,4 @@
 |4|Display of pressure| The display on LED will be shown for the given range as HIGH or LOW|
 |5|Refill the air by itself| Automatically the air will be filled again when one sided pusher goes away from ambu bag|
 |6|Hold the bag tightly | Gripper should be in the range from 60degree-120degree|
-|7|Check the availability of patient by sensor| Patient will be sensed within the range of 0cm-4cm|
+|7|Check the availability of patient by sensor| Patient will be sensed within the range of 0cm-4cm by IR sensor|
