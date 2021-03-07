@@ -1,6 +1,9 @@
 # 2-CIRCUIT DIAGRAM:-
 
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/circuit%20diagram%20of%20anbu%20bag.png)
+
+
 # 4-BILL OF MATERIAL (B O M):-
 |SL.NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE OF|SPECIFICATION OF THE PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|AMOUNT|
 |----|----|---|------|-----|------|----|
