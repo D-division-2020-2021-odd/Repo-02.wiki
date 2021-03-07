@@ -13,7 +13,9 @@
 
 ## 4.2-FUNCTION TREE:-
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(33).png)
+
 
 ## 4.4-SUB SYSTEM IDENTIFIED
 
@@ -26,7 +28,11 @@
 
 ### 4.5-Establishing Means –Morphological Chart
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/1615119702322.jpg)
+
+
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/1615119702311.jpg)
 
 
 ### 4.6-Concept Generation
@@ -36,6 +42,10 @@
 
 
 ![c1](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160006.jpg?raw=true)
+
+
+**4.6.2-Concept 2**
+
 
 
 
