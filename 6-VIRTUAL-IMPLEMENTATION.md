@@ -1,7 +1,7 @@
 # 1-IMAGES OF 3D MODEL:-
 
 
-## 3D MODELS OF SUBSYSTEM-1:-
+## **3D MODELS OF SUBSYSTEM-1:-**
 
 ### 1.1-AMBU BAG
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ambu%20bag%20ss.png)
@@ -45,14 +45,14 @@
 
 
 
-## 3D MODELS OF SUBSYSTEM-2:-
+## **3D MODELS OF SUBSYSTEM-2:-**
 
 ### 2.1-DISPLAY WITH SHELF
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png)
 
 
 
-## 3D MODELS OF SUBSYSTEM-3:-
+## **3D MODELS OF SUBSYSTEM-3:-**
 
 
 ### 3.1-IR SENSOR
@@ -72,7 +72,7 @@
 
 
 
-## 3D MODEL OF ENTIRE SUBSYSTEM:-
+## **3D MODEL OF ENTIRE SUBSYSTEM:-**
 
 
 
