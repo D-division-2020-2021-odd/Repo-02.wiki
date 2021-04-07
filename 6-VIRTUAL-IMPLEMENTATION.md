@@ -29,7 +29,33 @@
 
 
 
-# 3-FLOW CHART:-
+# 3-FLOWCHART:-
+
+
+
+## SPRINT-1 FLOWCHART:-
+
+
+
+
+
+## SPRINT-2 FLOWCHART:-
+
+
+
+
+
+
+## SPRINT-3 FLOWCHART:-
+
+
+
+
+
+
+## FLOWCHART OF ENTIRE SYSTEM:-
+
+
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(26).png)
