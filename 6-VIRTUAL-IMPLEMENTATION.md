@@ -37,6 +37,9 @@ LED HOLDER
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20ss.png)
 LED
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/switch%20ss.png)
+SWITCH
+
 ## 3D MODEL OF ENTIRE SUBSYSTEM:-
 
 
