@@ -2,22 +2,34 @@
 
 
 
+
 ## SPRINT-1 CIRCUIT DIAGRAM:-
+
+
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%201%20C.png)
 
 
+
+
 ## SRPINT-2 CIRCUIT DIAGRAM:-
+
+
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%202%20C.jpg)
 
 
+
+
 ## SPRINT-3 CIRCUIT DIAGRAM:-
 
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%203%20C.jpg)
+
+
 
 
 ## CIRCUIT DIAGRAM OF THE ENTIRE SYSTEM:-
@@ -36,20 +48,29 @@
 ## SPRINT-1 FLOWCHART:-
 
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%201%20F.png)
 
 
+
+
 ## SPRINT-2 FLOWCHART:-
+
+
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%202%20F.png)
 
 
 
+
 ## SPRINT-3 FLOWCHART:-
 
 
+
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%203%20F.png)
+
 
 
 
@@ -59,6 +80,7 @@
 
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(26).png)
+
 
 
 
