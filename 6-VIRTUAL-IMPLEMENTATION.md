@@ -3,79 +3,72 @@
 
 ## 3D MODELS OF SUBSYSTEM-1:-
 
-
+### 1.1-AMBU BAG
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ambu%20bag%20ss.png)
 
 
-### AMBU BAG
-
+### 1.2-MASK
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/mask%20ss.png)
 
 
-### MASK
+### 1.3-MASK PIPE
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/mask%20pipe%20ss.png)
 
+
+
+### 1.4-AMBU BAG BASE
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ambu%20bag%20base%20ss.png)
 
 
-### AMBU BAG BASE
 
+### 1.5-DC MOTOR
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/dc%20motor%20ss.png)
 
 
-### DC MOTOR
-
+### 1.6-DC MOTOR BASE
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/dc%20motor%20base%20ss.png)
 
 
-### DC MOTOR BASE
 
+### 1.7-PUSHER
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pusher%20ss.png)
 
 
-### PUSHER
-
+### 1.8-PINION
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pinion%20ss.png)
 
 
-### PINION
 
+### 1.9-ROD
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rod%20ss.png)
 
 
-### ROD
 
 
 ## 3D MODELS OF SUBSYSTEM-2:-
 
-
-![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png)
-
-
-### DISPLAY WITH SHELF
+### 2.1-DISPLAY WITH SHELF
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png
 
 
 
 ## 3D MODELS OF SUBSYSTEM-3:-
 
+
+### 3.1-IR SENSOR
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ir%20sensor%20ss.png)
 
-
-### IR SENSOR
-
+### 3.2-LED HOLDER
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20holder%20ss.png)
 
 
-### LED HOLDER
-
+### 3.3-LED BULB
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20ss.png)
 
 
-### LED BULB
-
+### 3.4-SWITCH
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/switch%20ss.png)
 
-
-### SWITCH
 
 
 
