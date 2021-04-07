@@ -42,7 +42,7 @@
 ## SPRINT-2 FLOWCHART:-
 
 
-
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%202%20F.png)
 
 
 
