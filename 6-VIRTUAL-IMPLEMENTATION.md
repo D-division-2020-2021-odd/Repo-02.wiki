@@ -11,7 +11,7 @@
 ## SRPINT-2 CIRCUIT DIAGRAM:-
 
 
-
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%202%20C.jpg)
 
 
 ## SPRINT-3 CIRCUIT DIAGRAM:-
