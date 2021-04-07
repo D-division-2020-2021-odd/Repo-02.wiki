@@ -15,6 +15,9 @@ DC MOTOR
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pusher%20ss.png)
 PUSHER
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rod%20ss.png)
+ROD
+
 ## 3D MODELS OF SUBSYSTEM-2:-
 
 ## 3D MODELS OF SUBSYSTEM-3:-
