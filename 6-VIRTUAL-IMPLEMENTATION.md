@@ -31,6 +31,9 @@ DISPLAY WITH SHELF
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ir%20sensor%20ss.png)
 IR SENSOR
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20holder%20ss.png)
+LED HOLDER
+
 ## 3D MODEL OF ENTIRE SUBSYSTEM:-
 
 
