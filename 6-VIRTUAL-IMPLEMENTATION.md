@@ -1,7 +1,32 @@
 # 2-CIRCUIT DIAGRAM:-
 
 
+
+## SPRINT-1 CIRCUIT DIAGRAM:-
+
+
+
+
+
+## SRPINT-2 CIRCUIT DIAGRAM:-
+
+
+
+
+
+## SPRINT-3 CIRCUIT DIAGRAM:-
+
+
+
+
+
+## OVERALL CIRCUIT DIAGRAM OF THE MODEL:-
+
+
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/circuit%20diagram%20of%20anbu%20bag.png)
+
+
 
 
 # 3-FLOW CHART:-
