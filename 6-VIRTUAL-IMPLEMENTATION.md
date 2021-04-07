@@ -18,6 +18,9 @@ DC MOTOR
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pusher%20ss.png)
 PUSHER
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pinion%20ss.png)
+PINION
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rod%20ss.png)
 ROD
 
