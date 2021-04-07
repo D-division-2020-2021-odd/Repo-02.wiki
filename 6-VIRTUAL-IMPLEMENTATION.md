@@ -17,10 +17,10 @@
 ## SPRINT-3 CIRCUIT DIAGRAM:-
 
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%203%20C.jpg)
 
 
-
-## OVERALL CIRCUIT DIAGRAM OF THE MODEL:-
+## CIRCUIT DIAGRAM OF THE ENTIRE SYSTEM:-
 
 
 
