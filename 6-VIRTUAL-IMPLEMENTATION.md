@@ -12,6 +12,9 @@ AMBU BAG BASE
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/dc%20motor%20ss.png)
 DC MOTOR
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pusher%20ss.png)
+PUSHER
+
 ## 3D MODELS OF SUBSYSTEM-2:-
 
 ## 3D MODELS OF SUBSYSTEM-3:-
