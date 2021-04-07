@@ -28,6 +28,9 @@ DISPLAY WITH SHELF
 
 ## 3D MODELS OF SUBSYSTEM-3:-
 
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ir%20sensor%20ss.png)
+IR SENSOR
+
 ## 3D MODEL OF ENTIRE SUBSYSTEM:-
 
 
