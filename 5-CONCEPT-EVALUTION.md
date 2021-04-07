@@ -29,7 +29,7 @@
 
 
 
-![sc2](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/IMG_20210203_160017.jpg?raw=true)
+
 
 
 
