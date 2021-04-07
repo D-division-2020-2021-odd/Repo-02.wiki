@@ -48,7 +48,7 @@
 ## 3D MODELS OF SUBSYSTEM-2:-
 
 ### 2.1-DISPLAY WITH SHELF
-![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png)
 
 
 
