@@ -3,50 +3,87 @@
 
 ## 3D MODELS OF SUBSYSTEM-1:-
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ambu%20bag%20ss.png)
-AMBU BAG
+
+
+### AMBU BAG
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/mask%20ss.png)
-MASK
+
+
+### MASK
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ambu%20bag%20base%20ss.png)
-AMBU BAG BASE
+
+
+### AMBU BAG BASE
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/dc%20motor%20ss.png)
-DC MOTOR
+
+
+### DC MOTOR
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/dc%20motor%20base%20ss.png)
-DC MOTOR BASE
+
+
+### DC MOTOR BASE
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pusher%20ss.png)
-PUSHER
+
+
+### PUSHER
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/pinion%20ss.png)
-PINION
+
+
+### PINION
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rod%20ss.png)
-ROD
+
+
+### ROD
+
 
 ## 3D MODELS OF SUBSYSTEM-2:-
 
+
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/display%20%2B%20shelf%20ss.png)
-DISPLAY WITH SHELF
+
+
+### DISPLAY WITH SHELF
+
+
 
 ## 3D MODELS OF SUBSYSTEM-3:-
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/ir%20sensor%20ss.png)
-IR SENSOR
+
+
+### IR SENSOR
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20holder%20ss.png)
-LED HOLDER
+
+
+### LED HOLDER
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/led%20ss.png)
-LED
+
+
+### LED BULB
 
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/switch%20ss.png)
-SWITCH
+
+
+### SWITCH
+
+
 
 ## 3D MODEL OF ENTIRE SUBSYSTEM:-
+
+
+
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/aseemmmbblllyyy.png)
 
 
 
