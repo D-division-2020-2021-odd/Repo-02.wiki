@@ -5,7 +5,7 @@
 ## SPRINT-1 CIRCUIT DIAGRAM:-
 
 
-
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/SP%201%20C.png)
 
 
 ## SRPINT-2 CIRCUIT DIAGRAM:-
