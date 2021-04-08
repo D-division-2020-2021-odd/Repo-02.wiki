@@ -39,7 +39,7 @@
 
 
 ### 1.9-RACK
-
+![image of rack](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rack.png?raw=true)
 
 
 ### 1.9-ROD
