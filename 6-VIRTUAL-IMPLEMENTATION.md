@@ -42,7 +42,7 @@
 ![image of rack](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rack.png?raw=true)
 
 
-### 1.9-ROD
+### 1.9.1-ROD
 ![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/rod%20ss.png)
 
 
