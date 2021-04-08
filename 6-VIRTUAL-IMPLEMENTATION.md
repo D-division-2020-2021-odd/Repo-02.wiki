@@ -72,7 +72,7 @@
 
 
 
-## **3D MODEL OF ENTIRE SUBSYSTEM:-**
+## **3D MODEL OF ENTIRE SYSTEM:-**
 
 
 
