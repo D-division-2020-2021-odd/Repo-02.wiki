@@ -14,7 +14,7 @@
 ## 4.2-FUNCTION TREE:-
 
 
-![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(61).png)
+![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/Screenshot%20(62).png)
 
 
 ## 4.3-FUNCTION CLUSTERING:-
