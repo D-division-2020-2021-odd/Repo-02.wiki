@@ -76,7 +76,7 @@
 
 
 
-![](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/aseemmmbblllyyy.png)
+![image of 3d model](https://github.com/D-division-2020-2021-odd/Repo-02/blob/main/snip%20of%20model%20team%202.png?raw=true)
 
 
 
