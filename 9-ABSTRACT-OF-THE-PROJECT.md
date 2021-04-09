@@ -1,4 +1,4 @@
-##  Abstract :-
+
  The high concentration and rapid increase in lung diseases caused by COVID-19 has suddenly led medical
  staff to face of ventilator in emergency situation. In this context, many enthusiasts and/or designer all
 over the world have started to think about low cost and open-source solution for emergency ventilation, with the 
